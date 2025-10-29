@@ -10,7 +10,7 @@
 
 ## 🙏 Online playground
 
-Special thanks to Silan Hu for providing an online version of the project, which requires no installation. You can access it at [https://easy-notebook.silan.tech/](https://easy-notebook.silan.tech/).
+To be updated.
 
 ## 📦 Installation
 
@@ -82,6 +82,19 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Yuanyuan Zhang**: Beijing Baixingkefu Network Technology Co., Ltd.; [zhang.huanzhiyuan@gmail.com](mailto:zhang.huanzhiyuan@gmail.com)
 - **Xiangyu Chang**: School of Management, Xi’an Jiaotong University; [xiangyuchang@xjtu.edu.cn](mailto:xiangyuchang@xjtu.edu.cn) 
 
-## 📄 Publication Status
+## 📄 Publication
 
-This work is currently under submission for publication. We appreciate your interest and support. 
+**Status**: Under review at STAT.
+
+**Preprint**: Available on arXiv at [https://arxiv.org/abs/2510.24339](https://arxiv.org/abs/2510.24339)
+
+**Citation**:
+```bibtex
+@article{jiang2025vdsagents,
+  title={VDSAgents: A PCS-Guided Multi-Agent System for Veridical Data Science Automation},
+  author={Jiang, Yunxuan and Hu, Silan and Wang, Xiaoning and Zhang, Yuanyuan and Chang, Xiangyu},
+  journal={arXiv preprint arXiv:2510.24339},
+  year={2025}
+}
+``` 
+
